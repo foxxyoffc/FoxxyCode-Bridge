@@ -1,0 +1,14 @@
+{
+  "name": "foxxycode-bridge",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Local Termux bridge for FoxxyCode and OpenCode",
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js && node --check src/bridge.js && node --check src/pairing.js && node --check src/auth.js && node --check src/config.js && node --check src/opencode/client.js && node --check src/opencode/events.js && node --check src/opencode/model-selector.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
