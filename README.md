@@ -208,7 +208,7 @@ npm start
 
 <br/><br/>
 
-Dibuat dengan 🧡 oleh **FoxxyOffc**
+Project By **FoxxyOffc**
 
 Kalau project ini bermanfaat, jangan lupa kasih ⭐ di repository ini, ya!
 
@@ -216,6 +216,6 @@ Kalau project ini bermanfaat, jangan lupa kasih ⭐ di repository ini, ya!
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<sub>© FoxxyOffc · FoxxyCode Bridge</sub>
+<sub>©2026 FoxxyOffc · FoxxyCode Bridge All Right Reserved</sub>
 
 </div>
